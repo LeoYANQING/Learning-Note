@@ -1,8 +1,12 @@
-# Optimal Transport
-
-Leo Sin's Blogs:
-
-
+---
+title: "Optimal Transport：从 Wasserstein 距离到 Sinkhorn 算法"
+date: 2026-07-25
+excerpt: "用工厂与门店的运输问题，直观理解 Wasserstein 距离、线性规划和 Sinkhorn 交替缩放。"
+tags:
+  - optimal transport
+  - wasserstein distance
+  - sinkhorn
+---
 
 参考：https://coderlemon17\.github\.io/posts/2022/07\-16\-ot/
 
@@ -252,4 +256,3 @@ print("Sinkhorn 总成本:", np.round(np.sum(P * C), 2))
 - 如果供需目标都是 1，这在数学上叫**双随机矩阵（Doubly Stochastic Matrix）**。
 
 注：欧式距离是量“两个点”之间的直线距离；而 Wasserstein 距离是量“两堆沙子（两个分布）”互相转换的搬运成本。
-
